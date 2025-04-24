@@ -1,6 +1,6 @@
 In den 2010ern wurden Wiederveröffentlichungen der Fire Emblem GBA-Spiele über Nintendos Virtual Console durchgeführt. Hierbei wurden alle Spiele für die WiiU öffentlich kaufbar und Fire Emblem 8: The Sacred Stones für den 3DS durch das Botschafter-Programm verfügbar gemacht. 
 
-Diese Seite soll irgendwann eine vollständige Dokumentation aller Unterschiede in diesen Veröffentlichungen darstellen, ist aber momentan noch unvollständig und wird nur rohe Werte ohne genauere technische Erklärung beinhalten. Ursprünglich wurde eine Dokumentation bei (https://feuniverse.us/t/differences-between-gba-version-and-wiiu-vc-version/6364) durchgeführt, aber es wurden nur die US-Versionen von FE7 und FE8 untersucht. Wir werden alle Versionen irgendwann durchsucht haben(Momentan nur FE6)
+Diese Seite soll irgendwann eine vollständige Dokumentation aller Unterschiede in diesen Veröffentlichungen darstellen, ist aber momentan noch unvollständig und wird fürs Erste nur rohe Hexwerte ohne genauere technische Erklärung beinhalten. Ursprünglich wurde eine Dokumentation bei (https://feuniverse.us/t/differences-between-gba-version-and-wiiu-vc-version/6364) durchgeführt, aber es wurden nur die US-Versionen von FE7 und FE8 untersucht. Wir werden alle Versionen irgendwann durchsucht haben(Momentan nur FE6)
 
 # 3DS:
 Etwas unspektakulär, aber es existieren auf der ROM-Ebene keine Unterschiede in der 3DS-Virtual Console von FE8, es sind 1:1 die GBA-Versionen des Spiels(Alle Regionalen Varianten wurden in einem Hexeditor auf Unterschiede verglichen).
