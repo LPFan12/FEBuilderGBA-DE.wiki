@@ -2,13 +2,13 @@ In den 2010ern wurden Wiederveröffentlichungen der Fire Emblem GBA-Spiele über
 
 Diese Seite soll irgendwann eine vollständige Dokumentation aller Unterschiede in diesen Veröffentlichungen darstellen, ist aber momentan noch unvollständig und wird fürs Erste nur rohe Hexwerte ohne genauere technische Erklärung beinhalten. Ursprünglich wurde eine Dokumentation bei (https://feuniverse.us/t/differences-between-gba-version-and-wiiu-vc-version/6364) durchgeführt, aber es wurden nur die US-Versionen von FE7 und FE8 untersucht. Wir werden alle Versionen irgendwann durchsucht haben(Momentan nur FE6).
 
-# 3DS:
+# 3DS
 Etwas unspektakulär, aber es existieren auf der ROM-Ebene keine Unterschiede in der 3DS-Virtual Console von FE8, es sind 1:1 die GBA-Versionen des Spiels(Alle Regionalen Varianten wurden in einem Hexeditor auf Unterschiede verglichen).
 
-# WiiU:
+# WiiU
 Im Zuge der WiiU GBA Virtual Console bekamen die Fire Emblem GBA Spiele leicht veränderte Versionen, welche theoretisch als "Revision 1" oder eine "1.1" angesehen werden könnten. Da sie den originalen GBA Versionen sehr ähnlich sind können sie problemlos durch FEBuilder-DE genau wie sie bearbeitet werden. Sie können lediglich nicht als Basisrom für die Erstellung eines .UPS-Patches verwendet werden, dafür benötigt es die originale GBA Version des jeweiligen Spiels.
 
-## FE6:
+## FE6
 
 Ab 0x3C28(Laut FEBuilder die Funktion "Delete6C"):
 
